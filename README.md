@@ -67,7 +67,7 @@ Choose the block for your dataset. The preprocessing script builds medication ma
 ### MIMIC-III
 
 ```bash
-python preprocessing/prepare_records.py --mimic 3 --raw-dir data/raw/mimic3 --mapping-dir data/mappings --output-dir data/processed/mimic3
+python prepare_records.py --mimic 3 --raw-dir data/raw/mimic3 --mapping-dir data/mappings --output-dir data/processed/mimic3
 python A_main.py --mimic 3
 python A_main.py --mimic 3 --test
 ```
@@ -75,7 +75,7 @@ python A_main.py --mimic 3 --test
 ### MIMIC-IV
 
 ```bash
-python preprocessing/prepare_records.py --mimic 4 --raw-dir data/raw/mimic4 --mapping-dir data/mappings --output-dir data/processed/mimic4
+python prepare_records.py --mimic 4 --raw-dir data/raw/mimic4 --mapping-dir data/mappings --output-dir data/processed/mimic4
 python A_main.py --mimic 4
 python A_main.py --mimic 4 --test
 ```
@@ -92,8 +92,8 @@ python A_main.py --mimic 4 --test
 | `A_main.py` | Role preparation, training, and held-out evaluation |
 | `model.py`, `layers.py` | CAREMed model and graph/temporal layers |
 | `util.py` | Molecular inputs, visit batching, and metrics |
-| `preprocessing/prepare_records.py` | Raw MIMIC and drug mapping preprocessing |
-| `preprocessing/prepare_graphs.py` | Patient splits, co-occurrence graphs, and visit role generation |
+| `prepare_records.py` | Raw MIMIC and drug mapping preprocessing |
+| `prepare_graphs.py` | Patient splits, co-occurrence graphs, and visit role generation |
 
 ## Citation and acknowledgments
 
